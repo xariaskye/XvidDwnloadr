@@ -2,7 +2,7 @@
 
 Save videos from public X posts. One product, one link.
 
-**Live:** https://xviddwnloadr-xariaskyes-projects.vercel.app
+**Live:** https://xviddwnloadr.vercel.app
 
 Paste a post URL. XvidDwnloadr pulls the video, plays it, and gives you the file. Phone, tablet, or computer. The site is the product. iOS, Android, and browser extensions ship from this same repo.
 
@@ -50,8 +50,6 @@ node scripts/download.mjs "https://x.com/user/status/123"
 
 ## Notes
 
-Public video posts only. Photos, private accounts, and deleted posts will not download. The downloader depends on x-downloader.com, so if that service is down, this is down.
+Public video posts only. Photos, private accounts, and deleted posts will not download.
 
 Personal use. Do not scrape accounts or repost other people's videos.
-
-Download flow adapted from [TwitterXVideoDownloader/x-twitter-video-downloader-workflow](https://github.com/TwitterXVideoDownloader/x-twitter-video-downloader-workflow), MIT.
