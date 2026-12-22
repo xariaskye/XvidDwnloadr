@@ -14,7 +14,7 @@ Paste a post URL. XvidDwnloadr pulls the video, plays it, and gives you the file
 
 A direct link works too. Put the post URL after `?url=`.
 
-Example: https://xviddwnloadr-xariaskyes-projects.vercel.app/?url=https://x.com/user/status/123
+Example: https://xviddwnloadr.vercel.app/?url=https://x.com/user/status/123
 
 Swap `https://x.com/user/status/123` for the real post. Opening that link fills the box for you.
 
