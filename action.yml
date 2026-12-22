@@ -1,5 +1,5 @@
 name: "XvidDwnloadr"
-description: "Download an X (Twitter) video in a GitHub workflow. Same flow as x-downloader.com."
+description: "Download an X (Twitter) video in HD quality with NO watermark(s)."
 author: "Xaria Skye"
 inputs:
   video_url:
@@ -13,4 +13,4 @@ runs:
   main: "index.js"
 branding:
   icon: "download"
-  color: "purple"
+  color: "pink"
